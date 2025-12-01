@@ -46,6 +46,11 @@ Modul ini membahas integrasi layanan lokasi (GPS) dan peta digital dalam aplikas
 9. menyimpan data untuk menyimpan semua meker dalam SharedPreferences dan Memuat ulang saat aplikasi dibuka kembali
 10. hapus meker
 
-## penjelasan program 
+## penjelasan program
+
 1. (flutter_map) nah library ini itu digunakan untuk menampilkan peta dari OpenStreetMap. nah disini pengguna itu bisa melihat peta, menggeser, zoom, dan juga menekan lama untuk menambahkan maker
-2. (geolocator) 
+2. (geolocator) nah geolocator digunakan untuk memeriksa izin GPS, kemudian mengambil koordinat pengguna dan menggeser kamera peta ke posisi tersebut
+3. lalu ada reverse geocoding, disini koorinat digunakan untuk menghasilkan alamat seperti, namajalan, dusun dan lain lain
+4. marker dan catatan, marker yang ditambahkan itu berisi posisi, catatan, alamat, kategori, dan juga waktu
+5. lalu disini juga ada SharedPreferences ini digunakan untuk menyimpan marker agar tidak hilang saat aplikasi ditutup
+6. penghapusan marker disini marker dapat ditekan untuk menampilkan informasi dan tombol delete
